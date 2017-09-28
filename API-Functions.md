@@ -13,11 +13,29 @@
 
 # API Functions
 ## Domains
+### Get list of domains
+`GET /api/domains?query=foo&sort=id-asc,name-desc,type-asc,records-asc`
+
+**Response**
+```json
+{
+  "pages": {
+    "current": 21,
+    "total": 42
+  },
+  "results": [
+    {
+      "id": 1,
+      "name": "example.com",
+      "type": "MASTER",
+      "records": 21
+    }
+  ]
+}
+```
+
 ### Create
 * [TODO] create(name, type) -> id
-### Read
-* [TODO] get(id) -> id, name, type
-* [TO BE DISCUSSED] get_num_records(id) -> number of records in zone
 ### Update
 * [TODO] set type(id, type)
 ### Delete
