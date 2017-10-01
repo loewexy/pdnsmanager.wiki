@@ -10,4 +10,4 @@
 
 # API Functions
 
-* [Domains][[API Domains]]
+* [[Domains | API Domains]]
