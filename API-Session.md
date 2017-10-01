@@ -1,0 +1,26 @@
+# Sessions
+Sessions are used to authenticate subsequent request from a client. For the created session the client receives a token. This should be provided in the HTTP header `X-Authentication` for the following requests. The server can check with that token of the client authenticated before, and is also able to retrieve the user-id of that user from memory. The session should time out if no request occurs for a defined time.
+
+## Add a new session
+`POST /api/sessions`
+
+The provided token should be 64 byte (512-bit) of cryptographic strong entropy, encoded with base64.
+
+### Body
+```json
+{
+  "username": "foo",
+  "password": "bar"
+}
+```
+
+### Response
+```json
+{
+  "username": "foo",
+  "token": "3X6x4Osgm1rFuujAv6fqf0O/ITlXJ3ChlvKdEnUy/kNZ/Dlzzr2sZ6OalqkFYRrgSulyL0e4E7DJf4NW35mpyQ=="
+}
+```
+
+## Delete Session (Log out)
+`DELETE /api/sessions/{token}`
