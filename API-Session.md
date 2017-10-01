@@ -1,6 +1,8 @@
 # Sessions
 Sessions are used to authenticate subsequent request from a client. For the created session the client receives a token. This should be provided in the HTTP header `X-Authentication` for the following requests. The server can check with that token of the client authenticated before, and is also able to retrieve the user-id of that user from memory. The session should time out if no request occurs for a defined time.
 
+Session information can be stored in PHP APCu for persistence between calls. While this approach requires the PHP-APCu extension to be present it does not rely on the PHP Session and is therefore also possible for clients which do not handle cookies.
+
 ## Add a new session
 `POST /api/sessions`
 
