@@ -1,3 +1,3 @@
 * [[Home]]
-* [[API Function]]
+* [[API Functions]]
   * [[API Domains]]
