@@ -1,6 +1,7 @@
 # Domains
 ## Get list of domains
 `GET /domains?page=5&pagesize=10&query=foo&sort=id-asc,name-desc,type-asc,records-asc`
+
 | parameter | explanation |
 | --- | --- |
 | page | The page of the results to return |
