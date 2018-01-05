@@ -29,3 +29,4 @@ This documentation documents the API in version 1. All URLs are relative to `/ap
 
 * [[Sessions | API Sessions]]
 * [[Domains | API Domains]]
+* [[Records | API Records]]
