@@ -2,3 +2,4 @@
 * [[API Functions]]
   * [[Sessions | API Sessions]]
   * [[Domains | API Domains]]
+  * [[Records | API Records]]
