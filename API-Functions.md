@@ -22,6 +22,9 @@ The JSON examples use the following Convention
 }
 ```
 
+# Versioning
+This documentation documents the API in version 1. All URLs are relative to `/api/v1`
+
 # API Functions
 
 * [[Sessions | API Sessions]]
