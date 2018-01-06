@@ -4,8 +4,8 @@
 
 | parameter | explanation |
 | --- | --- |
-| page | The page of the results to return |
-| pagesize | How many items should be on each page |
+| page | The page of the results to return, if ommited returns page 1 |
+| pagesize | How many items should be on each page, if ommited page size is infinite therefore all results are returned |
 | domain | A comma separated list of domain ids from which records should be returned, if omitted all records accessible by this user are returned |
 | queryName | A search query on the record name |
 | type | A comma separated list of record types (case insensitive) |

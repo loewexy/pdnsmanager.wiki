@@ -4,8 +4,8 @@
 
 | parameter | explanation |
 | --- | --- |
-| page | The page of the results to return |
-| pagesize | How many items should be on each page |
+| page | The page of the results to return, if ommited returns page 1 |
+| pagesize | How many items should be on each page, if ommited page size is infinite therefore all results are returned |
 | query | A search query |
 | sort | A comma separated list of field names to sort (in this order) combined with the sort order (see example) |
 
