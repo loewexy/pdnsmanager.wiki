@@ -97,9 +97,9 @@ This call, other than the others in the `/users` section can also be accessed by
 ### Body
 ```json
 {
-  "name": "administrator",
-  "type": "admin",
-  "password": "supersecretpassword"
+  "name?": "administrator",
+  "type?": "admin",
+  "password?": "supersecretpassword"
 }
 ```
 ### Response
