@@ -32,3 +32,4 @@ This documentation documents the API in version 1. All URLs are relative to `/ap
 * [[Records | API Records]]
   * [[Credentials | API Record Credentials]]
 * [[Users | API Users]]
+  * [[Permissions | API Users Permissions]]
