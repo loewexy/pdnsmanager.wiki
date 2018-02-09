@@ -4,3 +4,4 @@
   * [[Domains | API Domains]]
   * [[Records | API Records]]
     * [[Credentials | API Record Credentials]]
+  * [[Users | API Users]]
