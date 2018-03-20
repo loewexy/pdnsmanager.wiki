@@ -27,6 +27,12 @@
       "name": "example.com",
       "type": "MASTER",
       "records": 21
+    },
+    {
+      "id": 2,
+      "name": "example.com",
+      "type": "SLAVE",
+      "master": "12.34.56.78"
     }
   ]
 }
@@ -35,11 +41,21 @@
 ## Create new domain
 `POST /domains`
 
+Note this won't create a SOA record for the domain, so it stays invalid until the SOA is set using the API below.
+
 ### Body
 ```json
 {
   "name": "example.com",
   "type": "MASTER"
+}
+```
+Or for a slave zone:
+```json
+{
+  "name": "example.com",
+  "type": "SLAVE",
+  "master": "12.34.56.78"
 }
 ```
 
@@ -55,6 +71,15 @@
   "id": 21,
   "name": "example.com",
   "type": "MASTER"
+}
+```
+Or for a slave zone:
+```json
+{
+  "id": 21,
+  "name": "example.com",
+  "type": "SLAVE",
+  "master": "12.34.56.78"
 }
 ```
 
@@ -84,9 +109,20 @@
   "records": 21
 }
 ```
+Or for a slave zone:
+```json
+{
+  "id": 1,
+  "name": "example.com",
+  "type": "SLAVE",
+  "master": "12.34.56.78"
+}
+```
 
 ## Get SOA information
 `GET /domains/{id}/soa`
+
+Does not work for slave zones.
 
 ### Response
 | code | result |
@@ -108,6 +144,8 @@
 
 ## Update SOA information
 `PUT /domains/{id}/soa`
+
+Does not work for slave zones.
 
 ### Body
 ```json
