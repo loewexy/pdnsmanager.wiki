@@ -1,13 +1,14 @@
 # Domains
 ## Get list of domains
-`GET /domains?page=5&pagesize=10&query=foo&sort=id-asc,name-desc,type-asc,records-asc`
+`GET /domains?page=5&pagesize=10&query=foo&sort=id-asc,name-desc,type-asc,records-asc&type=MASTER`
 
 | parameter | explanation |
 | --- | --- |
-| page | The page of the results to return, if ommited returns page 1 |
-| pagesize | How many items should be on each page, if ommited page size is infinite therefore all results are returned |
+| page | The page of the results to return, if omitted returns page 1 |
+| pagesize | How many items should be on each page, if omitted page size is infinite therefore all results are returned |
 | query | A search query |
 | sort | A comma separated list of field names to sort (in this order) combined with the sort order (see example) |
+| type | Filter for specific type, if omitted return all types |
 
 ### Response
 | code | result |
