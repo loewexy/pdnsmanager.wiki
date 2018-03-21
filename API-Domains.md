@@ -45,6 +45,8 @@
 
 Note this won't create a SOA record for the domain, so it stays invalid until the SOA is set using the API below.
 
+Can currently only be called by an admin user.
+
 ### Body
 ```json
 {
@@ -87,6 +89,8 @@ Or for a slave zone:
 
 ## Delete domain
 `DELETE /domains/{id}`
+
+Can currently only be called by an admin user.
 
 ### Response
 | code | result |
