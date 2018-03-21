@@ -33,7 +33,8 @@
       "id": 2,
       "name": "example.com",
       "type": "SLAVE",
-      "master": "12.34.56.78"
+      "master": "12.34.56.78",
+      "records": 10
     }
   ]
 }
@@ -116,7 +117,8 @@ Or for a slave zone:
   "id": 1,
   "name": "example.com",
   "type": "SLAVE",
-  "master": "12.34.56.78"
+  "master": "12.34.56.78",
+  "records": 10
 }
 ```
 
