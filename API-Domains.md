@@ -126,6 +126,25 @@ Or for a slave zone:
 }
 ```
 
+## Update domain
+`PUT /domains/{id}`
+
+This is only valid for slave zones to update the master. All other fields will be ignored.
+
+### Body
+```json
+{
+  "master": "1.2.3.4"
+}
+```
+### Response
+| code | result |
+| --- | --- |
+| 204 | Everything was successful, the answer body is therefore empty |
+| 404 | The given domain id does not exist |
+| 405 | The given domain is not a slave zone |
+| 422 | One of the required fields is missing |
+
 ## Get SOA information
 `GET /domains/{id}/soa`
 
