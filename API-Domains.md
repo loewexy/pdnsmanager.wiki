@@ -191,4 +191,5 @@ Does not work for slave zones.
 | --- | --- |
 | 204 | Everything was successful, the answer body is therefore empty |
 | 404 | The given domain id does not exist |
+| 405 | The given domain was not a master or a native zone |
 | 422 | One of the required fields is missing |
