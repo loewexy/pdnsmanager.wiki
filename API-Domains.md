@@ -160,10 +160,10 @@ Does not work for slave zones.
 
 ```json
 {
-  "primary": 1,
-  "email": "example.com",
-  "refresh": "MASTER",
-  "retry": 21,
+  "primary": "ns1.example.com",
+  "email": "hostmaster@example.com",
+  "refresh": 3600,
+  "retry": 900,
   "expire": 604800,
   "ttl": 86400,
   "serial": 2017121801
