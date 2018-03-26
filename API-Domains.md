@@ -156,7 +156,7 @@ Does not work for slave zones.
 | code | result |
 | --- | --- |
 | 200 | Call was successful |
-| 404 | The given domain id does not exist |
+| 404 | The given domain id does not exist or has no SOA record |
 
 ```json
 {
