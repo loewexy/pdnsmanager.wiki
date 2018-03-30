@@ -67,6 +67,7 @@ Or for a slave zone:
 | code | result |
 | --- | --- |
 | 201 | Everything was successful, domain has been created |
+| 400 | Type is invalid |
 | 409 | A domain with that name already exists |
 | 422 | One of the required fields is missing |
 
