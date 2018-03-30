@@ -106,14 +106,16 @@
 ## Update record
 `PUT /records/{id}`
 
+Not set properties will not be updated.
+
 ### Body
 ```json
 {
-  "name": "dns.example.com",
-  "type": "A",
-  "content": "1.2.3.4",
-  "priority": 0,
-  "ttl": 86400
+  "?name": "dns.example.com",
+  "?type": "A",
+  "?content": "1.2.3.4",
+  "?priority": 0,
+  "?ttl": 86400
 }
 ```
 ### Response
