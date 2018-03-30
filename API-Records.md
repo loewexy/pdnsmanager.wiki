@@ -73,7 +73,7 @@
 }
 ```
 
-## Delete domain
+## Delete record
 `DELETE /records/{id}`
 
 ### Response
