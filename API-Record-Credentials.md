@@ -1,13 +1,11 @@
 # Record credentials
 ## Get list of credentials
-`GET /records/{id}/credentials?page=5&pagesize=10&sort=id-asc,description-desc,type-asc`
+`GET /records/{id}/credentials?page=5&pagesize=10`
 
 | parameter | explanation |
 | --- | --- |
 | page | The page of the results to return, if ommited returns page 1 |
 | pagesize | How many items should be on each page, if ommited page size is infinite therefore all results are returned |
-| queryContent | A search query on the record content |
-| sort | A comma separated list of field names to sort (in this order) combined with the sort order (see example) |
 
 ### Response
 | code | result |
