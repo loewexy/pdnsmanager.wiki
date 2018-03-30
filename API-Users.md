@@ -72,14 +72,14 @@ Where not otherwise noted all calls in this section can only be used by admin us
 | 204 | Everything was successful, the answer body is therefore empty |
 | 404 | The given user id does not exist |
 
-## Get single domain
+## Get single user
 `GET /users/{id}`
 
 ### Response
 | code | result |
 | --- | --- |
 | 200 | Call was successful |
-| 404 | The given domain id does not exist |
+| 404 | The given user id does not exist |
 
 ```json
 {
