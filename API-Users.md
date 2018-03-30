@@ -56,7 +56,7 @@ Where not otherwise noted all calls in this section can only be used by admin us
 
 ```json
 {
-  "id": 21
+  "id": 21,
   "name": "administrator",
   "type": "admin",
   "password": "supersecretpassword"
