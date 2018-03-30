@@ -124,4 +124,3 @@ Not set properties will not be updated.
 | 204 | Everything was successful, the answer body is therefore empty |
 | 400 | Given record type is not valid |
 | 404 | The given domain id does not exist |
-| 422 | One of the required fields is missing |
