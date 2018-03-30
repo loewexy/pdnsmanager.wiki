@@ -59,7 +59,7 @@
 }
 ```
 
-## Delete domain
+## Delete credential
 `DELETE /records/{id}/credentials/{id}`
 
 ### Response
