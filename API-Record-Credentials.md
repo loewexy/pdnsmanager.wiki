@@ -66,6 +66,7 @@
 | code | result |
 | --- | --- |
 | 204 | Everything was successful, the answer body is therefore empty |
+| 403 | User has no permission for the record |
 | 404 | The given record id does not exist |
 
 ## Get single credential
