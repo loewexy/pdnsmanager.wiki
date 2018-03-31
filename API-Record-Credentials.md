@@ -11,6 +11,7 @@
 | code | result |
 | --- | --- |
 | 200 | Everything was successful |
+| 403 | User has no permissions for the given record |
 
 ```json
 {
