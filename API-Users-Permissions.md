@@ -1,5 +1,7 @@
 # User permissions
 
+All actions here are only for admin users. They will return a 403 error for users.
+
 ## Get list of permissions
 `GET /users/{id}/permissions?page=5&pagesize=10`
 
