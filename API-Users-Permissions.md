@@ -24,7 +24,7 @@ All actions here are only for admin users. They will return a 403 error for user
   },
   "results": [
     {
-      "id": 1,
+      "domainId": 1,
       "domainName": "example.com"
     }
   ]
