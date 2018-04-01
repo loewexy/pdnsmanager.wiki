@@ -105,5 +105,6 @@ If type is given the corosponding key or password attribute must be set.
 | code | result |
 | --- | --- |
 | 204 | Everything was successful, the answer body is therefore empty |
+| 403 | User has no permissions for this record |
 | 404 | The given domain id does not exist |
 | 422 | One of the required fields is missing, or key is invalid |
