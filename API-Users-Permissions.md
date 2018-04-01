@@ -22,7 +22,7 @@
   },
   "results": [
     {
-      "domainId": 1,
+      "id": 1,
       "domainName": "example.com"
     }
   ]
