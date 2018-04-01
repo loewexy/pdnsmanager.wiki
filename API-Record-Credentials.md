@@ -90,6 +90,8 @@
 ## Update credential
 `PUT /records/{id}/credentials/{id}`
 
+If type is given the corosponding key or password attribute must be set.
+
 ### Body
 ```json
 {
