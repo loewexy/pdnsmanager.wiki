@@ -48,6 +48,7 @@
 | --- | --- |
 | 201 | Everything was successful, domain has been created |
 | 400 | Either type is not valid, or key is not a valid public key |
+| 404 | The given record was not found. |
 | 422 | One of the required fields is missing |
 
 ```json
