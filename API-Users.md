@@ -102,7 +102,7 @@ This call with `me` as id (`/users/me`) can be called by any user and refers to 
 
 This call with `me` as id (`/users/me`) can be called by any user and refers to the current user. In this case only the password property is valid.
 
-Name and password are only valid for native users. Type can be changed for any user.
+Name and password are only valid for native users for others they are ignored. Type can be changed for any user.
 
 ### Body
 ```json
