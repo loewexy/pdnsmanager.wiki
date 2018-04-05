@@ -118,4 +118,3 @@ Name and password are only valid for native users for others they are ignored. T
 | 204 | Everything was successful, the answer body is therefore empty |
 | 404 | The given user id does not exist |
 | 409 | A user with that name already exists |
-| 422 | One of the required fields is missing |
