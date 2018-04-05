@@ -29,7 +29,8 @@ Where not otherwise noted all calls in this section can only be used by admin us
     {
       "id": 1,
       "name": "administrator",
-      "type": "admin"
+      "type": "admin",
+      "native": true
     }
   ]
 }
@@ -37,6 +38,8 @@ Where not otherwise noted all calls in this section can only be used by admin us
 
 ## Create new user
 `POST /users`
+
+This will create a native user.
 
 ### Body
 ```json
@@ -50,7 +53,7 @@ Where not otherwise noted all calls in this section can only be used by admin us
 ### Response
 | code | result |
 | --- | --- |
-| 201 | Everything was successful, domain has been created |
+| 201 | Everything was successful, user has been created |
 | 409 | A user with that name already exists |
 | 422 | One of the required fields is missing |
 
@@ -58,13 +61,14 @@ Where not otherwise noted all calls in this section can only be used by admin us
 {
   "id": 21,
   "name": "administrator",
-  "type": "admin",
-  "password": "supersecretpassword"
+  "type": "admin"
 }
 ```
 
 ## Delete user
 `DELETE /users/{id}`
+
+Will work for any user. But users from a not native backend can relogin if they exist there.
 
 ### Response
 | code | result |
@@ -74,6 +78,8 @@ Where not otherwise noted all calls in this section can only be used by admin us
 
 ## Get single user
 `GET /users/{id}`
+
+This call with `me` as id (`/users/me`) can be called by any user and refers to the current user.
 
 ### Response
 | code | result |
@@ -85,14 +91,17 @@ Where not otherwise noted all calls in this section can only be used by admin us
 {
   "id": 1,
   "name": "administrator",
-  "type": "admin"
+  "type": "admin",
+  "native": true
 }
 ```
 
 ## Update user
 `PUT /users/{id}`
 
-This call, other than the others in the `/users` section can also be accessed by non admin users. In this case only the `password` field can be set, all others must not be set.
+This call with `me` as id (`/users/me`) can be called by any user and refers to the current user. In this case only the password property is valid.
+
+Name and password are only valid for native users. Type can be changed for any user.
 
 ### Body
 ```json
