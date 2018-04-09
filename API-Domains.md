@@ -132,7 +132,7 @@ Or for a slave zone:
 
 This is only valid for slave zones to update the master. All other fields will be ignored.
 
-Can currently only be called by an admin user.
+User needs permission for the given domain.
 
 ### Body
 ```json
