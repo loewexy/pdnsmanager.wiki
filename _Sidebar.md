@@ -6,3 +6,4 @@
     * [[Credentials | API Record Credentials]]
   * [[Users | API Users]]
     * [[Permissions | API Users Permissions]]
+  * [[Setup | API Setup]]
