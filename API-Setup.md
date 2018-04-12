@@ -16,7 +16,7 @@ This API is only used for the initial setup.
   },
   "admin": {
     "name": "initaladmin",
-    "password: "foo"
+    "password": "foo"
   }
 }
 ```
