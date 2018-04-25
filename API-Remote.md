@@ -31,3 +31,4 @@ This call returns the ip of the client. This can e.g. be used for dynamic DNS Cl
 | 204 | Everything okay, therefore content is empty |
 | 403 | No permission for the given record |
 | 404 | Record does not exist |
+| 422 | One of the required arguments is missing |
