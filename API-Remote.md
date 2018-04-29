@@ -32,3 +32,19 @@ This call returns the ip of the client. This can e.g. be used for dynamic DNS Cl
 | 403 | No permission for the given record |
 | 404 | Record does not exist |
 | 422 | One of the required arguments is missing |
+
+## Get server time
+`GET /remote/servertime`
+
+This call returns the time of the server. This can be used to obtain a timestamp for the signature api.
+
+### Response
+| code | result |
+| --- | --- |
+| 200 | Everything okay |
+
+```json
+{
+  "time": 1525006738
+}
+```
