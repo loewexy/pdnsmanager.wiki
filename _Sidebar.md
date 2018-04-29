@@ -8,3 +8,4 @@
     * [[Permissions | API Users Permissions]]
   * [[Setup | API Setup]]
   * [[Remote | API Remote]]
+  * [[Upgrade | API Upgrade]]
