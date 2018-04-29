@@ -48,3 +48,33 @@ This call returns the time of the server. This can be used to obtain a timestamp
   "time": 1525006738
 }
 ```
+
+## Update with key
+`POST /remote/updatekey`
+
+This API does the authentication via an RSA signature. To obtain the signature you must have a Unix-Timestamp with sufficient precision. You can obtain it from the server with the `GET /remote/servertime` API. Concatenate the record id (as string), the content and the timestamp (also as string). Sign this data with SHA512 using your private key and base64 encode the signature.
+
+### Request
+```json
+{
+  "record": 5,
+  "content": "1.2.3.4",
+  "time": 1525009108,
+  "signature": "YIRJppYL55dOuC[...]u0sXYgClo="
+}
+```
+
+| parameter | explanation |
+| --- | --- |
+| record | The id of the record to update |
+| content | The new content |
+| time | The unix timestamp used in the signature |
+| signature | The signature |
+
+### Response
+| code | result |
+| --- | --- |
+| 204 | Everything okay, therefore content is empty |
+| 403 | No permission for the given record |
+| 404 | Record does not exist |
+| 422 | One of the required arguments is missing |
