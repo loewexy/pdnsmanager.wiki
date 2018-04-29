@@ -2,7 +2,7 @@
 
 This API is only used for the initial setup. It is only available if no config file is present.
 
-## Get list of users
+## Set up PDNS manager
 `POST /setup`
 
 ```json
