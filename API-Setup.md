@@ -1,6 +1,6 @@
 # Setup
 
-This API is only used for the initial setup.
+This API is only used for the initial setup. It is only available if no config file is present.
 
 ## Get list of users
 `POST /setup`
